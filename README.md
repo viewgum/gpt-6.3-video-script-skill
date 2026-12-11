@@ -75,4 +75,4 @@ paste into GPT-6.3 Astra: [viewgum/gpt-6.3-small-business-prompts](https://githu
 [CC BY 4.0](LICENSE). Credit "ViewGum" with a link to this repository.
 
 The skill writes the words; the video is a separate job. ViewGum turns a script into a finished vertical short with a voice,
-pictures, captions and music, priced before it starts, and GPT-6.3 Astra is in early access there: https://viewgum.com
+pictures, captions and music, priced before it starts, and anyone can pick GPT-6.3 Astra there by the Make button: https://viewgum.com
