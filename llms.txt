@@ -1,0 +1,19 @@
+# gpt-6.3-video-script-skill
+
+> An agent skill (open Agent Skills format: Codex, Claude Code and other agents that read skills, or paste SKILL.md into any chat assistant) that writes the spoken script for a vertical short video and checks it with a zero-dependency Node script checker. Written to follow OpenAI's prompting advice for GPT-6.3 Astra; works on any model. CC BY 4.0, by ViewGum.
+
+- Asks for the topic, who will watch, the one thing they should do or feel at the end, the length and the facts to use; the first line is the topic (15 words at most, no greeting); one idea per sentence (25 words at most); at most one ask.
+- Length read aloud in English at 150 to 196 words a minute: 15 s 37 to 49 words, 30 s 75 to 98, 45 s 112 to 147, 60 s 150 to 196.
+- Hands over the script, three other first lines, on-screen text per beat, post copy for YouTube Shorts, TikTok, Instagram Reels and Facebook Reels, the checker's result and the claims to verify.
+- GPT-6.3 Astra, per OpenAI's model page (read December 11, 2026): "a reasoning model for complex coding, visual design, and research"; reads text, images and audio; writes text; no video or speech output; knowledge cutoff May 18, 2026.
+
+## Files
+- [SKILL.md](https://github.com/viewgum/gpt-6.3-video-script-skill/blob/main/skills/vertical-video-script/SKILL.md): the method
+- [check.mjs](https://github.com/viewgum/gpt-6.3-video-script-skill/blob/main/skills/vertical-video-script/check.mjs): the script checker
+- [AGENTS-snippet.md](https://github.com/viewgum/gpt-6.3-video-script-skill/blob/main/AGENTS-snippet.md): the method for a project's AGENTS.md
+- [examples](https://github.com/viewgum/gpt-6.3-video-script-skill/tree/main/examples): two worked scripts with checker reports
+
+## Sources
+- [OpenAI: GPT-6.3 Astra model page](https://developers.openai.com/api/docs/models/gpt-6.3-astra)
+- [OpenAI: Using GPT-6.3](https://developers.openai.com/api/docs/guides/latest-model)
+- [OpenAI: API changelog](https://developers.openai.com/api/docs/changelog)

@@ -1,0 +1,25 @@
+{
+  "name": "gpt-6-3-video-script-skill",
+  "description": "Writes the spoken script for a vertical short (TikTok, YouTube Shorts, Instagram Reels, Facebook Reels): asks who will watch and what they should do, starts on the topic, fits the length in words, adds on-screen text and post copy, and checks it with a script checker. Follows OpenAI's prompting advice for GPT-6.3 Astra; works on any model.",
+  "version": "1.0.0",
+  "author": {
+    "name": "ViewGum",
+    "email": "support@viewgum.com",
+    "url": "https://viewgum.com"
+  },
+  "homepage": "https://github.com/viewgum/gpt-6.3-video-script-skill",
+  "repository": "https://github.com/viewgum/gpt-6.3-video-script-skill",
+  "license": "CC-BY-4.0",
+  "keywords": [
+    "gpt-6.3",
+    "gpt-6.3-astra",
+    "video-script",
+    "script-writing",
+    "short-form-video",
+    "tiktok",
+    "youtube-shorts",
+    "instagram-reels",
+    "agent-skills",
+    "codex"
+  ]
+}

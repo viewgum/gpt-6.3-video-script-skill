@@ -1,0 +1,14 @@
+{
+  "name": "gpt-6.3-video-script-skill",
+  "private": true,
+  "type": "module",
+  "description": "An agent skill that writes and checks the spoken script for a vertical short video, following OpenAI's prompting advice for GPT-6.3 Astra.",
+  "license": "CC-BY-4.0",
+  "scripts": {
+    "test": "node test.mjs",
+    "check": "node skills/vertical-video-script/check.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
